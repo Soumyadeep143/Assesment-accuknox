@@ -1,0 +1,8 @@
+name,email
+Asha Verma,asha.verma@example.com
+Rohan Mehta,rohan.mehta@example.com
+Priya Nair,priya.nair@example.com
+Kabir Singh,kabir.singh@example.com
+Asha Verma,ASHA.VERMA@example.com
+Broken Row,not-an-email
+,missing.name@example.com
